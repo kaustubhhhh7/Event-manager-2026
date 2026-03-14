@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Luxury Event Management Home Page</title>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Work+Sans:wght@300;400;500;600;700;800&amp;family=Playfair+Display:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+  tailwind.config = {
+    darkMode: "class",
+    theme: {
+      extend: {
+        colors: {
+          "primary": "#d41132",
+          "background-light": "#f8f6f6",
+          "background-dark": "#221013",
+          "gold": "#D4AF37",
+          "maroon-dark": "#1A0C0E",
+          "maroon-light": "#3D1D22",
+        },
+        fontFamily: {
+          "display": ["Work Sans", "sans-serif"],
+          "serif": ["Playfair Display", "serif"]
+        },
+        borderRadius: {"DEFAULT": "0.5rem", "lg": "1rem", "xl": "1.5rem", "full": "9999px"},
+      },
+    },
+  }
+</script>
+</head>
+<body class="bg-background-light dark:bg-background-dark text-slate-900 dark:text-slate-100 font-display min-h-screen">
+<div class="relative flex h-auto min-h-screen w-full flex-col group/design-root overflow-x-hidden">
+<div class="layout-container flex h-full grow flex-col">
+<header class="flex items-center justify-between whitespace-nowrap border-b border-solid border-maroon-light px-10 py-4 bg-maroon-dark/95 backdrop-blur sticky top-0 z-50">
+<div class="flex items-center gap-4 text-primary">
+<span class="material-symbols-outlined text-3xl">celebration</span>
+<h2 class="text-slate-100 font-serif text-2xl font-bold leading-tight tracking-wide">Royal Celebrations</h2>
+</div>
+<div class="flex flex-1 justify-end gap-8">
+<nav class="flex items-center gap-9">
+<a class="text-slate-200 hover:text-gold transition-colors text-sm font-medium leading-normal uppercase tracking-wider" href="#">Home</a>
+<a class="text-slate-200 hover:text-gold transition-colors text-sm font-medium leading-normal uppercase tracking-wider" href="#">Services</a>
+<a class="text-slate-200 hover:text-gold transition-colors text-sm font-medium leading-normal uppercase tracking-wider" href="#">Portfolio</a>
+<a class="text-slate-200 hover:text-gold transition-colors text-sm font-medium leading-normal uppercase tracking-wider" href="#">Testimonials</a>
+<a class="text-slate-200 hover:text-gold transition-colors text-sm font-medium leading-normal uppercase tracking-wider" href="#">Contact</a>
+</nav>
+<button class="flex min-w-[120px] max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-full h-10 px-6 bg-primary hover:bg-primary/90 text-white text-sm font-bold leading-normal tracking-[0.05em] uppercase transition-all shadow-[0_0_15px_rgba(212,17,50,0.4)] hover:shadow-[0_0_20px_rgba(212,17,50,0.6)]">
+<span class="truncate">Book Now</span>
+</button>
+</div>
+</header>
+<main class="flex-1 flex flex-col">
+<!-- Hero Section -->
+<section class="relative w-full h-[80vh] min-h-[600px] flex items-center justify-center bg-cover bg-center bg-no-repeat px-4" data-alt="Grand luxury Indian wedding mandap decoration" style='background-image: linear-gradient(rgba(34, 16, 19, 0.6) 0%, rgba(34, 16, 19, 0.8) 100%), url("https://lh3.googleusercontent.com/aida-public/AB6AXuANUnINstyNsfbTMX9iVz2-cH9YIE5-IJIWZZ-GK6ibBtTWIzLtyxeFUMjg1aGkoby0ZuBRPyRyJdfdKmmYJEwVmH6c-me2OEH1_CQbUrMdvhommemaOdD2ZzYc6xtR4Fx6k6CxqjBhsDnaAN-1ChRhzf14U_ZkM-3XEmb4pq9Eq__4L6zKqzQdWrt3Akp2qSEaBMWiWyPOXFGHwfeSYjey-jPAPJR26f9FHVf_AEOhKAKwjemiFgkSw6K359Falv00KRZk9EU9Sorm");'>
+<div class="flex flex-col gap-6 text-center max-w-4xl mx-auto items-center">
+<h1 class="text-white font-serif text-5xl md:text-7xl font-bold leading-tight tracking-wide drop-shadow-lg">
+              Crafting Timeless Celebrations
+            </h1>
+<h2 class="text-gold text-lg md:text-xl font-medium leading-relaxed tracking-wider uppercase drop-shadow-md">
+              Premium Event Management for Unforgettable Moments
+            </h2>
+<div class="h-px w-24 bg-gold mx-auto my-4"></div>
+<button class="mt-4 flex min-w-[160px] cursor-pointer items-center justify-center overflow-hidden rounded-full h-14 px-8 bg-gold hover:bg-white text-maroon-dark hover:text-primary text-base font-bold leading-normal tracking-[0.1em] uppercase transition-all shadow-[0_4px_14px_rgba(212,175,55,0.4)]">
+<span class="truncate">Begin Your Journey</span>
+</button>
+</div>
+</section>
+<!-- Services Section -->
+<section class="py-20 px-10 max-w-7xl mx-auto w-full">
+<div class="text-center mb-16">
+<h2 class="font-serif text-4xl font-bold text-gold mb-4">Our Luxury Services</h2>
+<p class="text-slate-400 max-w-2xl mx-auto text-lg">Exquisite planning for the most discerning clients. We transform your vision into an extraordinary reality.</p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+<!-- Service Card 1 -->
+<div class="flex flex-col group rounded-xl overflow-hidden border border-maroon-light hover:border-gold transition-colors duration-300 bg-maroon-dark shadow-[0_8px_30px_rgba(0,0,0,0.3)]">
+<div class="w-full bg-center bg-no-repeat aspect-[4/3] bg-cover relative overflow-hidden" data-alt="Luxury traditional Indian wedding setup" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuCUwVNpdj2JE1DYNcA3AjIz3SCwf6xdLUkLXUhLorD5Im8xThtv5fBtlbkH9zgnpirnZ1GJ4K7rX8JLC2O5fhVOVvEVubucdS6KGMiH7igplAKIMsD53Y8r_ZTknvnrf9K646X-GjR9vJ0nW6b-OZetbtkTZe0jK9Y4ogM6Ez42trA3_j5och9SjU0z6mOY8R3hD2nGqn2-cwNJWmjRrpViZZx4ZwwSvAayl_n5KYgTPlJ0vrB99aP7ZrecStnPqilFxqgpz7LwEPuu");'>
+<div class="absolute inset-0 bg-maroon-dark/20 group-hover:bg-transparent transition-colors duration-300"></div>
+</div>
+<div class="flex w-full grow flex-col items-center justify-center gap-3 p-8 text-center relative">
+<div class="absolute -top-6 bg-maroon-dark rounded-full p-3 border border-gold shadow-lg">
+<span class="material-symbols-outlined text-gold text-2xl">favorite</span>
+</div>
+<h3 class="text-gold font-serif text-2xl font-bold mt-4">Weddings</h3>
+<p class="text-slate-300 text-base leading-relaxed">Bespoke traditional and contemporary wedding planning, executing every detail with flawless precision.</p>
+<a class="mt-4 text-primary hover:text-gold font-medium uppercase tracking-wider text-sm flex items-center gap-1 transition-colors" href="#">
+                  Discover More <span class="material-symbols-outlined text-sm">arrow_forward</span>
+</a>
+</div>
+</div>
+<!-- Service Card 2 -->
+<div class="flex flex-col group rounded-xl overflow-hidden border border-maroon-light hover:border-gold transition-colors duration-300 bg-maroon-dark shadow-[0_8px_30px_rgba(0,0,0,0.3)]">
+<div class="w-full bg-center bg-no-repeat aspect-[4/3] bg-cover relative overflow-hidden" data-alt="Grand birthday celebration decoration" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuBkfemGOshHHC6BXsgc3w-PE9LUysGrJ9RpAMHW-pbAUdS_pLdBZC4FxlfdjxzTdITgjBsPvimAASwojZuwCLz7K5yEWJk__iXa6-uTaYySJWjrUrdBXYvbUpqBircektTKZs0PGJ-vHZKbJugzLEon28uubUf_vPWCRybRSvuNROwsJOXygbRHdFxcpxpF4hno5zYUI4IUoZUAMzqGWc1DzQIwiM9Y3x4NZbQH8IHOEqJEV5prz_Pr0VCwwavUnKn41sd1UUTK5fRJ");'>
+<div class="absolute inset-0 bg-maroon-dark/20 group-hover:bg-transparent transition-colors duration-300"></div>
+</div>
+<div class="flex w-full grow flex-col items-center justify-center gap-3 p-8 text-center relative">
+<div class="absolute -top-6 bg-maroon-dark rounded-full p-3 border border-gold shadow-lg">
+<span class="material-symbols-outlined text-gold text-2xl">cake</span>
+</div>
+<h3 class="text-gold font-serif text-2xl font-bold mt-4">Milestones</h3>
+<p class="text-slate-300 text-base leading-relaxed">Curated grand birthday and anniversary celebrations designed to create lifelong memories for all ages.</p>
+<a class="mt-4 text-primary hover:text-gold font-medium uppercase tracking-wider text-sm flex items-center gap-1 transition-colors" href="#">
+                  Discover More <span class="material-symbols-outlined text-sm">arrow_forward</span>
+</a>
+</div>
+</div>
+<!-- Service Card 3 -->
+<div class="flex flex-col group rounded-xl overflow-hidden border border-maroon-light hover:border-gold transition-colors duration-300 bg-maroon-dark shadow-[0_8px_30px_rgba(0,0,0,0.3)]">
+<div class="w-full bg-center bg-no-repeat aspect-[4/3] bg-cover relative overflow-hidden" data-alt="Elegant corporate gala dinner setup" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuB0upsxxmpe7E-RC75IXGogeIh0ZVb9qykQByS9A_MIuRiCzL3uFbKDSTditVWN6AtKDRbrZI6xU-6E3rvCJB8Ap1N3Ak60xtkP4d4hcTelwSwm79_fC1JRNbAshG0SNsvCNrSBW5e1yf_06wipaoGZK3Qu5ucsWsUvFR627sZCKrsuQtyXxBVTpZ2YKi6IyKz79bVlsbheFwdCrSRJjCOT-YgmKc_qEsso71tUtsXjnfZDBJqsK32KRRydPKhrvAwuE5BX2wlToj-W");'>
+<div class="absolute inset-0 bg-maroon-dark/20 group-hover:bg-transparent transition-colors duration-300"></div>
+</div>
+<div class="flex w-full grow flex-col items-center justify-center gap-3 p-8 text-center relative">
+<div class="absolute -top-6 bg-maroon-dark rounded-full p-3 border border-gold shadow-lg">
+<span class="material-symbols-outlined text-gold text-2xl">business_center</span>
+</div>
+<h3 class="text-gold font-serif text-2xl font-bold mt-4">Corporate Galas</h3>
+<p class="text-slate-300 text-base leading-relaxed">Sophisticated corporate events and brand launches that reflect your organization's prestige and vision.</p>
+<a class="mt-4 text-primary hover:text-gold font-medium uppercase tracking-wider text-sm flex items-center gap-1 transition-colors" href="#">
+                  Discover More <span class="material-symbols-outlined text-sm">arrow_forward</span>
+</a>
+</div>
+</div>
+</div>
+</section>
+</main>
+</div>
+</div>
+</body></html>
